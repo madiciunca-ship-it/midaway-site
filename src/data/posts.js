@@ -3762,7 +3762,7 @@ const posts = [
 
     `Dar nu asta m-a inspirat. Sau nu doar asta.`,
 
-    `În urmă cu câteva zile, cei de la Facultatea de Litere din Târgu Mureș mi-au dat, fără să știe, o idee. Totul a pornit de la cele șase cărți din colecția Midaway, pe care le-am oferit drept premii la concursul intitulat „Călimara cu cerneală”. Eu sunt în India, așa că, după finalizarea concursului, am participat la o întâlnire online cu organizatorii și cu cei trei câștigători, două tinere simpatice și un bărbat. Abia atunci m-am gândit că aș putea organiza un concurs literar prin Asociația Midaway, deschis tuturor celor care scriu, nu doar studenților unei universități.`,
+    `În urmă cu câteva zile, cei de la Casa de Cultură a Studenților din Târgu Mureș mi-au dat, fără să știe, o idee. Totul a pornit de la cele șase cărți din colecția Midaway, pe care le-am oferit drept premii la concursul intitulat „Călimara cu cerneală”. Eu sunt în India, așa că, după finalizarea concursului, am participat la o întâlnire online cu organizatorii și cu cei trei câștigători, două tinere simpatice și un bărbat. Abia atunci m-am gândit că aș putea organiza un concurs literar prin Asociația Midaway, deschis tuturor celor care scriu, nu doar studenților unei universități.`,
 
     `Că de ce nu?`,
 
