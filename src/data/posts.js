@@ -3731,6 +3731,194 @@ const posts = [
 
   ],
 },
+
+{
+  slug: "condei-de-midaway-un-craciun-care-schimba-ceva",
+  title: "Am terminat a unsprezecea carte. În decembrie, vreau să citesc altfel de povești.",
+  excerpt: "După opt cărți lansate în unsprezece luni, în decembrie mi-am propus să citesc poveștile voastre. Așa s-a născut Condei de Midaway, un program de creație literară al Asociației Midaway: 12 luni, 6 teme, o antologie. Prima ediție, Un Crăciun care schimbă ceva, se desfășoară între 1 și 21 decembrie 2026, cu participare gratuită.",
+  date: "2026-11-30",
+  author: "Mida Malena",
+  tags: [
+    "Midaway",
+    "Asociatia Midaway",
+    "Editura Midaway",
+    "Condei de Midaway",
+    "concurs literar",
+    "creatie literara",
+    "Craciun",
+    "antologie",
+    "carti",
+    "scriere creativa"
+  ],
+  cover: "/assets/blog/condei-de-midaway.png",
+  lang: "ro",
+  minutes: 8,
+  content: [
+    `*Și m-am gândit la toate poveștile voastre încă nescrise.*`,
+
+    `Anul acesta am scris și am lansat pe piața din România, sub numele de autor Mida Malena, nu mai puțin de opt cărți. Opt cărți în unsprezece luni. Tocmai am încheiat cea de-a unsprezecea carte a mea și mi-am promis că, în luna decembrie, nu voi mai scrie. Cel puțin, nu o să mă apuc de o altă carte.`,
+
+    `În schimb, mi-am propus să citesc. Și nu neapărat cărți pe care le pot găsi deja în librării. Mulți dintre prietenii mei mi-au scris, de ceva vreme încoace, că și ei și-ar dori să scrie o carte. Unii au deja ideea, alții și-au adunat chiar și notițele, iar restul… încă visează.`,
+
+    `Dar nu asta m-a inspirat. Sau nu doar asta.`,
+
+    `În urmă cu câteva zile, cei de la Facultatea de Litere din Târgu Mureș mi-au dat, fără să știe, o idee. Totul a pornit de la cele șase cărți din colecția Midaway, pe care le-am oferit drept premii la concursul intitulat „Călimara cu cerneală”. Eu sunt în India, așa că, după finalizarea concursului, am participat la o întâlnire online cu organizatorii și cu cei trei câștigători, două tinere simpatice și un bărbat. Abia atunci m-am gândit că aș putea organiza un concurs literar prin Asociația Midaway, deschis tuturor celor care scriu, nu doar studenților unei universități.`,
+
+    `Că de ce nu?`,
+
+    `Cu ceva ani în urmă am participat și eu la două concursuri pentru bloggeri începători și la ambele am obținut locul al doilea. Premiile au constat în cărți. Am fost chiar mândră de mine și m-am și lăudat cu asta pe rețelele sociale, la vremea respectivă. Le-am citit cu nesaț pe toate – unele dintre acele cărți chiar mi-au schimbat radical modul de a vedea viața. Erau povești inspiraționale, din viața autorilor. Poate că acolo s-a produs acel declic, iar astăzi scriu povești inspirate din propria mea viață, fără artificii: ce trăiesc, aștern pe hârtie.`,
+
+    `Și toate acestea, puse cap la cap, m-au făcut să mă întreb: de ce să nu descopăr ce scriu alți oameni, indiferent dacă au publicat deja o carte sau dacă manuscrisele lor nu au părăsit niciodată calculatorul personal? De ce să nu le ofer celor care visează să scrie o carte ocazia de a face un prim pas în această direcție?`,
+
+    `Iar pentru că, în cazul meu, o idee rareori rămâne singură, m-am gândit să nu ne oprim la un singur concurs. Pentru că, mno, unii vor fi sceptici, alții vor fi timizi, iar alții poate că încă nu au curajul să-și scoată poveștile la lumină.`,
+
+    `Așa s-a născut Condei de Midaway, un program de creație literară inițiat de Asociația Midaway, în parteneriat cu Editura Midaway. Da, ai citit bine. Asociația și editura sunt două entități distincte, chiar dacă poartă același nume.`,
+
+    `Ne-am propus să organizăm șase concursuri, pe parcursul a douăsprezece luni, cu șase teme literare diferite, iar la final să realizăm o antologie care să reunească o selecție dintre creațiile primite.`,
+
+    `Prima ediție începe pe 1 decembrie 2026.`,
+
+    `„Condei de Midaway”`,
+
+    `12 luni. 6 teme. O antologie.`,
+
+    `Ediția I – Un Crăciun care schimbă ceva`,
+
+    `1–21 decembrie 2026`,
+
+    `Vă invităm să scrieți o poveste originală, inspirată din realitate sau construită în întregime din imaginație, în care Crăciunul să joace un rol semnificativ în desfășurarea acțiunii.`,
+
+    `Poate fi povestea unei întâlniri neașteptate, a unei călătorii, a unei alegeri dificile, a unei pierderi, a unei regăsiri sau a unui nou început. Poate fi o întâmplare trăită de voi sau o poveste despre personaje care nu au existat niciodată.`,
+
+    `Acțiunea se poate desfășura oriunde în lume, într-un univers real sau imaginar, în trecut, în prezent ori într-un viitor posibil.`,
+
+    `Nu căutăm neapărat povești despre un Crăciun perfect și nu impunem un final fericit. Ne dorim însă să descoperim creații care pot emoționa, inspira, încuraja sau schimba perspectiva celui care le citește.`,
+
+    `*Cine poate participa?*`,
+
+    `Concursul este deschis tuturor persoanelor care au împlinit vârsta de 18 ani, indiferent de naționalitate, de țara de reședință sau de experiența literară.`,
+
+    `Participarea este gratuită. Nu este necesar să fi publicat anterior și nici să faceți parte dintr-o organizație literară.`,
+
+    `Persoanele implicate direct în organizarea sau evaluarea concursului, precum și membrii apropiați ai familiei evaluatorului, nu pot participa la această ediție.`,
+
+    `*Condițiile de participare*`,
+
+    `• Lucrarea trebuie să fie redactată în limba română, cu diacritice.`,
+
+    `• Sunt acceptate texte de proză scurtă, de ficțiune sau nonficțiune narativă, inclusiv creații fantastice.`,
+
+    `• Lungimea textului în versiunea finală trebuie să fie cuprinsă între 1.500 și 3.000 de cuvinte, fără a include titlul și numele autorului.`,
+
+    `• Fiecare participant poate înscrie o singură lucrare în cadrul acestei ediții.`,
+
+    `• Lucrarea trebuie să respecte tema concursului, să fie originală și să nu fi fost publicată anterior, integral sau parțial, în format tipărit ori digital, inclusiv pe bloguri, platforme literare sau rețele sociale.`,
+
+    `• Nu sunt acceptate opere plagiate, adaptări neautorizate ale creațiilor altor autori sau texte generate integral cu ajutorul inteligenței artificiale.`,
+
+    `• Lucrarea trebuie să fie creația unui singur autor, care deține drepturile necesare asupra textului și nu are angajamente contractuale care să împiedice participarea la concurs.`,
+
+    `• Este permisă utilizarea inteligenței artificiale în procesul de creație, cu condiția ca lucrarea să pornească de la un text original redactat de participant fără utilizarea AI pentru generarea conținutului literar inițial. În acest caz, autorul va transmite atât versiunea inițială, cât și versiunea finală, precizând pe scurt modul în care a utilizat inteligența artificială.`,
+
+    `• Utilizarea instrumentelor digitale pentru corectură ortografică, gramaticală și de punctuație nu necesită transmiterea versiunii inițiale.`,
+
+    `Ne dorim să descoperim vocea fiecărui autor, cu particularitățile, sensibilitatea și modul său propriu de a spune o poveste.`,
+
+    `Pentru a acorda timpul necesar lecturii și evaluării fiecărui manuscris, prima ediție a concursului este limitată la 30 de lucrări eligibile, acceptate în ordinea primirii documentației complete de înscriere.`,
+
+    `*Cum vă înscrieți?*`,
+
+    `Completați formularul de participare disponibil pe site-ul Asociației Midaway și trimiteți-l prin e-mail, împreună cu manuscrisul.`,
+
+    `Lucrarea va fi transmisă în format DOCX, cu font Times New Roman de 12 puncte și spațiere între rânduri de 1,5. Documentul va conține titlul lucrării, numele autorului și textul creației.`,
+
+    `În cazul utilizării inteligenței artificiale pentru dezvoltarea sau transformarea textului literar, vor fi transmise ambele versiuni ale lucrării, în documente separate, conform condițiilor de participare.`,
+
+    `Adresa de e-mail: office@midaway.ro`,
+
+    `Subiectul mesajului: Condei de Midaway – Ediția I – Titlul lucrării`,
+
+    `Înscrierile se încheie pe 21 decembrie 2026, la ora 23:59, ora României, sau mai devreme, dacă este atins numărul maxim de lucrări eligibile.`,
+
+    `În cazul atingerii numărului maxim de lucrări eligibile înainte de termen, închiderea înscrierilor va fi anunțată pe pagina oficială a concursului.`,
+
+    `Participanții ale căror lucrări sunt eligibile vor primi prin e-mail confirmarea înscrierii.`,
+
+    `*Cum vor fi evaluate lucrările?*`,
+
+    `Toate lucrările eligibile vor fi citite și evaluate personal de Ciunca Maria Magdalena, autoare care publică sub pseudonimul Mida Malena, fondatoare și președintă a Asociației Midaway.`,
+
+    `În alegerea creațiilor câștigătoare vor fi avute în vedere originalitatea, contribuția creativă a autorului, calitatea scriiturii, construcția narativă, modul în care este abordată tema și impactul asupra cititorului.`,
+
+    `Selecția se va realiza exclusiv pe baza valorii literare a textelor, fără voturi publice.`,
+
+    `Participarea la concurs nu presupune furnizarea unei evaluări literare individuale sau a unui raport editorial pentru fiecare lucrare înscrisă.`,
+
+    `*Premiile primei ediții*`,
+
+    `În ziua de Crăciun, pe 25 decembrie 2026, vom anunța laureații primei ediții Condei de Midaway.`,
+
+    `Cărțile oferite ca premii în cadrul primei ediții sunt puse la dispoziție de Editura Midaway, partenerul editorial al proiectului.`,
+
+    `Fiecare laureat va primi:`,
+
+    `• Trei cărți la alegere dintre titlurile disponibile în colecția Editurii Midaway.`,
+
+    `• O diplomă digitală de laureat, acordată de Asociația Midaway.`,
+
+    `Vor fi acordate maximum trei premii, fără o ierarhizare a laureaților.`,
+
+    `Expedierea cărților tipărite este gratuită la o adresă din România. Laureații care locuiesc în străinătate pot opta pentru livrarea la o adresă desemnată din România sau pentru cărți în format digital (PDF sau EPUB).`,
+
+    `Rezultatele vor fi publicate pe site-ul Asociației Midaway, iar laureații vor fi contactați individual prin e-mail.`,
+
+    `*Antologia Condei de Midaway*`,
+
+    `Pe parcursul următoarelor douăsprezece luni ne propunem să organizăm șase ediții ale concursului, fiecare cu o temă diferită.`,
+
+    `La finalul programului, intenționăm să reunim într-o antologie literară o parte dintre creațiile primite, în funcție de selecția editorială și de resursele disponibile.`,
+
+    `Un autor poate fi premiat o singură dată în cadrul programului anual, dar poate participa la edițiile următoare în vederea selecției pentru antologie.`,
+
+    `Selecția editorială pentru antologie este independentă de premierea din cadrul concursurilor. Astfel, și lucrările nepremiate vor putea fi luate în considerare pentru publicare.`,
+
+    `Autorii își păstrează drepturile asupra creațiilor înscrise. Eventuala publicare se va realiza numai cu acordul acestora, în baza unui contract distinct, fără taxe de publicare pentru autorii selectați.`,
+
+    `Proiectul este deschis colaborării cu parteneri și sponsori care doresc să susțină desfășurarea edițiilor viitoare și realizarea antologiei Condei de Midaway.`,
+
+    `*Regulament și înscriere*`,
+
+    `Regulamentul integral, formularul de înscriere și informațiile privind prelucrarea datelor personale sunt disponibile pe pagina oficială a proiectului Condei de Midaway, pe site-ul Asociației Midaway.`,
+
+    {
+      type: "paragraph",
+      parts: [
+        { text: "Accesează pagina concursului: " },
+        {
+          text: "Condei de Midaway",
+          href: "https://midaway.com/ro/proiecte/condei-de-midaway",
+          kind: "external"
+        }
+      ]
+    },
+
+    `------------------------`,
+
+    `Scriu deja de patru ani despre viața mea, despre oamenii pe care i-am întâlnit în diferite colțuri ale lumii și despre experiențele incredibile pe care le-am trăit în călătoriile mele.`,
+
+    `În decembrie, aș vrea să citesc și poveștile voastre, fie că le-ați trăit, fie că doar vi le-ați imaginat.`,
+
+    `Eu vă ofer din timpul meu, iar câtorva dintre voi le voi dărui și o parte din lumea mea: cărțile mele. Voi îmi oferiți ocazia de a vă citi înainte ca, poate, poveștile voastre să ajungă în librării.`,
+
+    `„Ne citim de Crăciun!”`,
+
+    `Mida Malena – fondatoarea Asociației Midaway`,
+
+    `------------------------`,
+    
+    `„Cărțile pot traversa granițe. Ideile, și mai departe.”`
+  ]
+},
   
 
   
