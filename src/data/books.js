@@ -1397,7 +1397,7 @@ hidden: false,
   formatDetails: {
     eBook: {
       type: "pdf",
-      pages: null, // De completat
+      pages: 239,
       isbn: "978-630-95478-7-3",  
     },
     epub: {
