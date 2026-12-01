@@ -1358,6 +1358,131 @@ hidden: false,
     hidden: false,
   },
 
+
+ // ————————————————————————————————————————————————
+ // 11. Maya Life Certification™ (RO)
+ // ————————————————————————————————————————————————
+
+{
+  id: "maya-life-certification-ro",
+  slug: "maya-life-certification-ro",
+  addedAt: "2026-12-01T00:00:00Z",
+  lang: "RO",
+  currency: "RON",
+
+  title: "Maya Life Certification™",
+  seoTitle: "Maya Life Certification™ | Mida Malena",
+  subtitle: "Între viața dintr-un ashram, întâlniri neașteptate și situații absurde, Maya descoperă cât de greu este să stabilești criteriile unei vieți bune.",
+  seoDescription: "Maya Life Certification™ de Mida Malena. Al doilea volum al seriei, un jurnal real de călătorie prin Kerala, Karnataka și Goa, cu umor și întâmplări imprevizibile.",
+  isNew: true,
+
+  author: "Mida Malena",
+  genre: "Jurnal de călătorie · Experiențe reale",
+  location: "Kerala · Karnataka · Goa · India",
+  tags: [
+    "India",
+    "Kerala",
+    "Karnataka",
+    "Goa",
+    "jurnal de călătorie",
+    "experiențe reale",
+    "călătorie solo",
+    "umor",
+    "întâlniri neașteptate",
+    "libertate",
+  ],
+  year: 2026,
+  publisher: "Editura Midaway",
+
+  formatDetails: {
+    eBook: {
+      type: "pdf",
+      pages: null, // De completat
+      isbn: "978-630-95478-7-3",  
+    },
+    epub: {
+      pages: null,
+      isbn: "978-630-95478-8-0",
+    },
+    paperback: {
+      pages: 260,
+      isbn: "978-630-95478-6-6",
+      dimensions: "14,8 x 21 cm", 
+      weight: null,
+    },
+  },
+
+  description: [
+    "În India, Maya încearcă să afle după ce criterii poate fi considerată bună o viață. India, firește, nu pare interesată să respecte vreun criteriu.",
+
+    "După primele trei săptămâni de călătorie, povestea continuă dincolo de Tamil Nadu și Pondicherry. Urmează Kerala, Karnataka și Goa, cu drumuri noi, întâlniri neașteptate și o întrebare care începe să cântărească tot mai mult: după ce criterii hotărâm că o viață este bună?",
+
+    "Maya ajunge întrun ashram, fără să știe prea bine ce presupune viața acolo. Întâlnirea cu Amma, regulile locului și oamenii pe care îi cunoaște îi oferă alte perspective, dar nu neapărat și răspunsuri definitive.",
+
+    "Călătoria continuă cu autobuze, camere schimbate, negocieri, ploi, căldură și cafea căutată uneori cu mai multă perseverență decât cazarea. Planurile se schimbă din mers, iar ceea ce părea o zi obișnuită poate deveni, fără niciun avertisment, material pentru încă un capitol.",
+
+    "În Goa, întâmplările capătă proporții tot mai greu de anticipat. Un bărbat pe nume Cesare îi oferă mai mult decât credea că negociase, o vacă pare neobișnuit de interesată de prezența ei, iar o serie de situații absurde începe să se transforme într-o nouă poveste.",
+
+    "La Panaji, două nopți aproape fără somn sunt compensate de întâlniri care îi rămân în minte. O conversație cu Fahad, proprietarul unui hostel, aduce perspective neașteptate asupra oamenilor, poveștilor și felului în care unele întâmplări ajung să-și găsească singure titlul.",
+
+    "Dar viața bună nu este alcătuită numai din momente plăcute. Câteodată înseamnă să accepți că ești obosită, că nu mai ai chef să negociezi nimic, că locul în care te afli nu este ceea ce sperai și că libertatea de a pleca este, în sine, un avantaj.",
+
+    "Cu observații directe, autoironie și umor, Mida Malena povestește experiențe trăite, fără să transforme India într-un decor idealizat sau fiecare întâmplare într-o lecție. Oamenii pot fi generoși, excentrici, surprinzători ori imposibil de înțeles, iar zilele bune nu sunt întotdeauna cele în care totul merge conform planului.",
+
+    "Este pentru tine dacă:",
+
+    "– îți plac jurnalele de călătorie în care întâmplările reale sunt mai surprinzătoare decât orice itinerar",
+    "– preferi poveștile despre oameni și situații neprevăzute în locul descrierilor turistice convenționale",
+    "– apreciezi umorul, autoironia și observațiile despre micile absurdități ale vieții",
+    "– te-ai întrebat vreodată dacă o zi nereușită poate face parte, totuși, dintr-o viață bună",
+    "– vrei să descoperi o Indie trăită din interiorul experiențelor cotidiene, nu doar admirată de la distanță",
+
+    "„Maya Life Certification™ – Kerala ••• Karnataka ••• Goa” este al doilea volum al seriei începute cu „Maya Bedsheet Certification™ – Tamil Nadu ••• Pondicherry”. Povestea continuă călătoria prin India, dar poate fi citită și independent.",
+
+    "De data aceasta, certificarea nu mai privește doar locurile în care Maya ajunge. În fiecare capitol, criteriile se schimbă, prioritățile sunt puse la încercare, iar verdictul rămâne surprinzător de simplu: o viață bună nu este neapărat o viață în care totul merge bine.",
+
+    "„După ce criterii hotărâm că o viață este bună?”",
+  ],
+
+  // Denumiri propuse pentru fișierele de pe site
+  coverUrl: "/assets/books/maya-life-certification-cover.png",
+  extraImage: "/assets/books/maya-life-certification-back.png",
+
+  files: {
+    PDF: "maya-life-ro.pdf",
+    EPUB: "maya-life-ro.epub",
+  },
+
+  sampleUrl: "/files/sample-maya-life-certification.pdf",
+
+  // Prețurile se completează înainte de publicare
+  prices: {
+    PDF: 45,
+    EPUB: 45,
+    PAPERBACK: 70,
+    AUDIOBOOK: 0
+  },
+
+  // Activăm formatele după încărcarea fișierelor
+  availability: {
+    PDF: true,
+    EPUB: true,
+    PAPERBACK: false,
+    AUDIOBOOK: false
+  },
+
+  payLink: null,
+
+  targ: {
+    visible: true,
+    price: 60,
+    launch: true,
+  },
+
+  hidden: false,
+},
+
+
 ];
 
 // Export opțional: listă standard pentru UI
