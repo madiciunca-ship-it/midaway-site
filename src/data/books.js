@@ -950,7 +950,7 @@ hidden: false,
   tags: ["travel", "introspective", "boundaries", "freedom", "desire", "possession", "autofiction", "femininity"],
   year: 2026,
   publisher: "Editura Midaway",
-  isNew: true,
+  isNew: false,
 
   formatDetails: {
     eBook: {
@@ -1408,7 +1408,7 @@ hidden: false,
       pages: 260,
       isbn: "978-630-95478-6-6",
       dimensions: "14,8 x 21 cm", 
-      weight: null,
+      weight: 370,
     },
   },
 
