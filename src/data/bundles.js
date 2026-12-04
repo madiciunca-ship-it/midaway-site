@@ -1,4 +1,4 @@
-import { BOOKS } from "./books";
+import { BOOKS } from "./books.js";
 
 export const BUNDLE_FORMATS = ["PDF", "EPUB", "PAPERBACK"];
 
