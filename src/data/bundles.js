@@ -88,6 +88,59 @@ export const BUNDLES = [
     PAPERBACK: 0.2,
   },
 },
+
+{
+    id: "pachet-midaway-ro",
+    slug: "pachet-midaway-ro",
+    lang: "RO",
+    currency: "RON",
+    addedAt: "2026-12-05T00:00:00Z",
+    isBundle: true,
+    isNew: true,
+
+    // Ascuns până la lansarea campaniei de Crăciun.
+    hidden: true,
+
+    title: "Pachet MIDAWAY",
+    seoTitle: "Pachet MIDAWAY | Mida Malena",
+    seoDescription:
+    "Pachetul complet MIDAWAY: cărțile românești de Mida Malena, disponibile în PDF, EPUB sau ediție fizică.",
+    subtitle: "Toate poveștile MIDAWAY, la un loc.",
+    author: "Mida Malena",
+    publisher: "Editura Midaway",
+    year: 2026,
+    genre: "Pachet promoțional",
+    location: "Asia",
+    tags: ["Asia", "pachet promoțional", "colecție completă", "Mida Malena"],
+
+    // O urcăm înainte de lansarea campaniei.
+    coverUrl: "/assets/books/pachet-midaway-cover.png",
+
+    description: [
+        "Pachetul complet MIDAWAY reunește cărțile scrise de Mida Malena: drumuri prin Asia, locuri care rămân în memorie, oameni care schimbă direcția unei povești și întrebările care apar, uneori, abia după ce pleci.",
+      "Include toate titlurile românești disponibile în prezent. Colecția va fi actualizată pe măsură ce apar noi cărți MIDAWAY.",
+    ],
+
+    bookIds: [
+      "o-zi-ro",
+      "vietnam-ro",
+      "indonezia-1-ro",
+      "indonezia-2-ro",
+      "focuri-care-nu-ating-ro",
+      "vietnam-2-ro",
+      "thailanda-1-ro",
+      "iubeste-ma-dar-nu-ma-poseda-ro",
+      "maya-bro-si-hakuna-matata-ro",
+      "maya-bedsheet-certification-ro",
+      "maya-life-certification-ro",
+    ],
+
+    discounts: {
+      PDF: 0.25,
+      EPUB: 0.25,
+      PAPERBACK: 0.2,
+    },
+  },
 ];
 
 export function getBundleById(id) {
