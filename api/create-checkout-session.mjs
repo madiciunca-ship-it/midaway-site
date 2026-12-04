@@ -1,6 +1,7 @@
 // /api/create-checkout-session.mjs
 import Stripe from "stripe";
 import { BOOKS } from "../src/data/books.js";
+import { BUNDLES, getBundleForSale } from "../src/data/bundles.js";
 
 const STRIPE_KEY = process.env.STRIPE_SECRET_KEY || "";
 const SITE = process.env.SITE_URL || "https://midaway.ro";
@@ -23,7 +24,9 @@ for (const b of BOOKS) {
       if (b.availability?.[up]) ALLOWED_KEYS.add(`${b.id}:${up}`);
     }
   }
-}
+}const BUNDLE_MAP = new Map(
+  BUNDLES.map((bundle) => [bundle.id, bundle])
+);
 
 // ─────────────────────────────────────────────────────────────────────────────
 //  Helpers
@@ -48,6 +51,22 @@ const isServiceItem = (it) =>
   String(it?.id || "").startsWith("svc-");
 
 const isPaperbackFmt = (fmt) => String(fmt || "").toUpperCase() === "PAPERBACK";
+function splitBundleAmount(totalCents, books, format) {
+  const weights = books.map((book) =>
+    Math.max(1, Math.round(Number(book.prices?.[format] || 0) * 100))
+  );
+
+  const totalWeight = weights.reduce((sum, value) => sum + value, 0);
+  let remaining = totalCents;
+
+  return weights.map((weight, index) => {
+    if (index === weights.length - 1) return remaining;
+
+    const amount = Math.round((totalCents * weight) / totalWeight);
+    remaining -= amount;
+    return amount;
+  });
+}
 
 // Acceptă ambele forme de meta din front-end și normalizează pt. Stripe metadata
 function buildSessionMeta(rawMeta) {
@@ -126,6 +145,57 @@ export default async function handler(req, res) {
           quantity: Math.max(1, Number(it.qty) || 1),
           currency: String(it.currency || "RON").toLowerCase(),
         });
+        continue;
+      }
+
+      const rawBundle = BUNDLE_MAP.get(id);
+
+      if (rawBundle) {
+        const bundle = getBundleForSale(rawBundle);
+        const quantity = Math.max(1, Number(it.qty) || 1);
+        const includedBooks = bundle?.includedBooks || [];
+      
+        const supportedFormat = ["PDF", "EPUB", "PAPERBACK"].includes(fmt);
+      
+        if (
+          !bundle ||
+          !supportedFormat ||
+          !bundle.availability?.[fmt] ||
+          includedBooks.length === 0
+        ) {
+          rejected.push(`${id}:${fmt}`);
+          continue;
+        }
+      
+        // Pentru ebook-uri verificăm fișierul real al fiecărei cărți din pachet.
+        if (fmt !== "PAPERBACK") {
+          const missingFile = includedBooks.find(
+            (bundleBook) => !ALLOWED_KEYS.has(`${bundleBook.id}:${fmt}`)
+          );
+      
+          if (missingFile) {
+            rejected.push(`${missingFile.id}:${fmt}`);
+            continue;
+          }
+        }
+      
+        const totalCents = Math.round(Number(bundle.prices?.[fmt] || 0) * 100);
+        const amounts = splitBundleAmount(totalCents, includedBooks, fmt);
+      
+        includedBooks.forEach((bundleBook, index) => {
+          cleaned.push({
+            kind: "book",
+            book: bundleBook,
+            format: fmt,
+            unit_amount: amounts[index],
+            quantity,
+            currency: String(bundle.currency || "RON").toLowerCase(),
+            fileKey: fmt === "PAPERBACK" ? null : `${bundleBook.id}:${fmt}`,
+            bundleId: bundle.id,
+            bundleTitle: bundle.title,
+          });
+        });
+      
         continue;
       }
 
@@ -211,7 +281,9 @@ export default async function handler(req, res) {
           currency,
           unit_amount: x.unit_amount,
           product_data: {
-            name: `${x.book.title} — ${x.format}`,
+            name: `${
+              x.bundleTitle ? `${x.bundleTitle} · ${x.book.title}` : x.book.title
+            } — ${x.format}`,
             metadata: {
               type: "book",
               id: x.book.id,

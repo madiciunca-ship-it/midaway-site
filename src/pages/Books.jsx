@@ -1,12 +1,18 @@
 // src/pages/Books.jsx
 import React, { useEffect, useMemo, useState } from "react";
 import { BOOKS } from "../data/books";
+import { BUNDLES } from "../data/bundles";
 import { Link } from "react-router-dom";
 import { BOOK_REVIEWS } from "../data/bookReviews";
 import { getSiteLanguage, setSiteLanguage } from "../utils/siteLanguage";
 
 const CARD_BG = "#fffef9"; // aceeași culoare ca background-ul cardului
+const CATALOG_ITEMS = [...BOOKS, ...BUNDLES];
 
+const getCatalogItemUrl = (item) =>
+  item.isBundle
+    ? `/carti/pachete/${item.id}`
+    : `/carti/${item.id}`;
 
 const Tag = ({ children }) => (
   <span
@@ -26,8 +32,13 @@ const Tag = ({ children }) => (
   </span>
 );
 
-const GENRES = Array.from(new Set(BOOKS.map((b) => b.genre))).sort();
-const LOCATIONS = Array.from(new Set(BOOKS.map((b) => b.location))).sort();
+const GENRES = Array.from(
+  new Set(CATALOG_ITEMS.map((item) => item.genre).filter(Boolean))
+).sort();
+
+const LOCATIONS = Array.from(
+  new Set(CATALOG_ITEMS.map((item) => item.location).filter(Boolean))
+).sort();
 function getBookRating(bookId) {
   const reviews = (BOOK_REVIEWS[bookId] || []).filter((r) => r && r.published !== false);
   if (!reviews.length) return null;
@@ -134,7 +145,7 @@ export default function Books() {
     const s = q.trim().toLowerCase();
 
     // ✅ pornește de la cărțile vizibile + doar limba paginii curente
-let list = BOOKS.filter((b) => {
+    let list = CATALOG_ITEMS.filter((b) => {
   if (b.hidden) return false;
   const bookLanguage = String(b.lang || "RO").toLowerCase();
   return lang === "en" ? bookLanguage === "en" : bookLanguage === "ro";
@@ -390,7 +401,7 @@ if (location !== pageUi.all) list = list.filter((b) => b.location === location);
                 )}
 
                 {/* Imagine */}
-                <Link to={`/carti/${book.id}`} style={{ display: "block" }}>
+                <Link to={getCatalogItemUrl(book)} style={{ display: "block" }}>
   <div
     className="coverH"
     style={{
@@ -439,7 +450,7 @@ if (location !== pageUi.all) list = list.filter((b) => b.location === location);
                 <div>
                   <h2 style={{ margin: "4px 0 0 0", fontSize: 18 }}>
                     <Link
-                      to={`/carti/${book.id}`}
+                      to={getCatalogItemUrl(book)}
                       style={{ color: "inherit", textDecoration: "none" }}
                     >
                       {book.title}
@@ -510,7 +521,7 @@ if (location !== pageUi.all) list = list.filter((b) => b.location === location);
                   )}
 
                   <Link
-                    to={`/carti/${book.id}`}
+                    to={getCatalogItemUrl(book)}
                     style={{
                       textAlign: "center",
                       padding: "10px 12px",

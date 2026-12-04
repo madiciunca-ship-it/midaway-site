@@ -147,7 +147,12 @@ function findBookByIdOrAlias(bookId) {
   return null;
 }
 
-export default function BookPurchasePanel({ book, bookId }) {
+export default function BookPurchasePanel({
+  book,
+  bookId,
+  formats,
+  afterPaymentText,
+}) {
   const resolvedBook = useMemo(
     () => book || findBookByIdOrAlias(bookId),
     [book, bookId]
@@ -496,10 +501,17 @@ const vendorTermsText = mainVendor
           marginTop: 12,
         }}
       >
-        {card("PDF", "📄")}
-        {card("EPUB", "📘")}
-        {card("PAPERBACK", "🛒")}
-        {card("AUDIOBOOK", "🎧")}
+        {(formats || ["PDF", "EPUB", "PAPERBACK", "AUDIOBOOK"]).map((format) =>
+  card(
+    format,
+    {
+      PDF: "📄",
+      EPUB: "📘",
+      PAPERBACK: "🛒",
+      AUDIOBOOK: "🎧",
+    }[format]
+  )
+)}
       </div>
 
       <p
@@ -510,7 +522,7 @@ const vendorTermsText = mainVendor
     textAlign: "center",
   }}
 >
-  {t.afterPayment}
+{afterPaymentText || t.afterPayment}
 </p>
       {/* 🔔 Intenționat NU mai randez aici „Specificații pe format”.
           Ele se randează sub „Detalii tehnice”, prin <FormatSpecs book={book} /> */}
