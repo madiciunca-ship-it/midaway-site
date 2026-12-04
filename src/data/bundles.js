@@ -44,7 +44,48 @@ export const BUNDLES = [
       EPUB: 0.25,
       PAPERBACK: 0.2,
     },
+},
+
+{
+  id: "pachet-indonezia-ro",
+  slug: "pachet-indonezia-ro",
+  lang: "RO",
+  currency: "RON",
+  addedAt: "2026-12-03T23:59:00Z",
+  isBundle: true,
+
+  title: "Pachet Indonezia",
+  seoTitle: "Pachet Indonezia | Mida Malena",
+  seoDescription:
+    "Pachet promoțional cu trei cărți de Mida Malena legate de Indonezia, disponibil în PDF, EPUB sau ediție fizică.",
+  subtitle: "Povești din Indonezia, la un loc.",
+  author: "Mida Malena",
+  publisher: "Editura Midaway",
+  year: 2026,
+  genre: "Pachet promoțional",
+  location: "Indonezia",
+  tags: ["Indonezia", "Bali", "Java", "pachet promoțional", "Mida Malena"],
+
+  // Urcăm ulterior coperta Canva cu acest nume.
+  coverUrl: "/assets/books/pachet-indonezia-cover.png",
+
+  description: [
+    "Un pachet promoțional care adună trei cărți despre drumuri prin Indonezia, locuri care rămân cu tine și ce se poate schimba în tine atunci când pleci fără să știi prea bine ce cauți.",
+    "În prezent, pachetul include titlurile de mai jos. Colecția va crește pe măsură ce apar noi cărți legate de Indonezia.",
+  ],
+
+  bookIds: [
+    "indonezia-1-ro",
+    "indonezia-2-ro",
+    "iubeste-ma-dar-nu-ma-poseda-ro",
+  ],
+
+  discounts: {
+    PDF: 0.25,
+    EPUB: 0.25,
+    PAPERBACK: 0.2,
   },
+},
 ];
 
 export function getBundleById(id) {
@@ -72,7 +113,12 @@ export function getBundleForSale(bundle) {
       0
     );
 
-    prices[format] = roundToFive(total * (1 - Number(bundle.discounts?.[format] || 0)));
+    const override = Number(bundle.priceOverrides?.[format]);
+
+prices[format] =
+  Number.isFinite(override) && override > 0
+    ? override
+    : roundToFive(total * (1 - Number(bundle.discounts?.[format] || 0)));
     availability[format] =
       includedBooks.length > 0 &&
       includedBooks.every((book) => book.availability?.[format] === true);
