@@ -10,6 +10,7 @@ export const BUNDLES = [
     currency: "RON",
     addedAt: "2026-12-04T00:00:00Z",
     isBundle: true,
+    isNew: true,
 
     title: "Pachet India",
     seoTitle: "Pachet India | Mida Malena",
@@ -53,6 +54,7 @@ export const BUNDLES = [
   currency: "RON",
   addedAt: "2026-12-03T23:59:00Z",
   isBundle: true,
+  isNew: true,
 
   title: "Pachet Indonezia",
   seoTitle: "Pachet Indonezia | Mida Malena",
