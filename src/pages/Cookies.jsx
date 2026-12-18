@@ -125,8 +125,7 @@ export default function Cookies() {
               <strong>Cookie-uri analitice</strong> – ne ajută să înțelegem cum
               este utilizat Site-ul (ex. pagini vizitate, durata sesiunii)
               pentru a îmbunătăți conținutul și structura. Pot fi furnizate de
-              servicii terțe precum <strong>Google Analytics</strong> sau{" "}
-              <strong>Vercel Analytics</strong>.
+              servicii terțe precum <strong>Google Analytics</strong>.
             </li>
             <li>
               <strong>Cookie-uri de marketing / media</strong> – pot proveni de
@@ -150,10 +149,7 @@ export default function Cookies() {
 
           <h2 className="font-cormorant">4. Cum poți gestiona cookie-urile</h2>
           <p style={{ lineHeight: 1.7 }}>
-            La prima accesare a Site-ului, poți alege ce tipuri de cookie-uri
-            accepți (prin bannerul de consimțământ, dacă este activ). Poți
-            modifica oricând aceste opțiuni sau poți șterge cookie-urile
-            existente din setările browserului tău.
+          La prima vizită, poți alege „Accept statisticile” sau „Refuz statisticile”. Poți schimba alegerea oricând din „Setări cookie-uri”, în partea de jos a site-ului.
           </p>
           <p style={{ lineHeight: 1.7 }}>
             Majoritatea browserelor permit: blocarea totală/parțială a
@@ -171,18 +167,16 @@ export default function Cookies() {
               browserul;
             </li>
             <li>
-              <strong>persistente</strong> – rămân pe dispozitiv o perioadă
-              determinată (de obicei între 1 zi și 12 luni), până la expirare
-              sau ștergere manuală.
-            </li>
+  <strong>persistente</strong> – rămân pe dispozitiv până la expirare sau
+  până când le ștergi. Cookie-urile Google Analytics expiră implicit
+  după doi ani. Browserul sau setările site-ului pot scurta această
+  perioadă.
+</li>
           </ul>
 
           <h2 className="font-cormorant">6. Consimțământul tău</h2>
           <p style={{ lineHeight: 1.7 }}>
-            Utilizând Site-ul și acceptând bannerul de consimțământ, ești de
-            acord cu utilizarea cookie-urilor conform acestei Politici. Poți
-            oricând retrage consimțământul prin ștergerea cookie-urilor sau
-            ajustarea setărilor browserului.
+          Google Analytics pornește doar după ce apeși „Accept statisticile”. Îți poți retrage acordul din „Setări cookie-uri”, alegând „Refuz statisticile”.
           </p>
 
           <h2 className="font-cormorant">7. Actualizări ale politicii</h2>
@@ -195,17 +189,17 @@ export default function Cookies() {
 
           <h2 className="font-cormorant">8. Contact</h2>
           <p style={{ lineHeight: 1.7 }}>
-            Dacă ai întrebări despre această politică sau despre modul în care
-            folosim cookie-urile, ne poți contacta la{" "}
-            <a href="mailto:contact@midaway.ro" style={{ color: "var(--accent)" }}>
-              contact@midaway.ro
-            </a>{" "}
-            sau prin{" "}
-            <Link to="/contact" style={{ color: "var(--accent)", textDecoration: "none" }}>
-              pagina de contact
-            </Link>
-            .
-          </p>
+  Dacă ai întrebări despre această politică sau despre cum folosim
+  cookie-urile, ne poți scrie la{" "}
+  <a href="mailto:contact@midaway.ro" style={{ color: "var(--accent)" }}>
+    contact@midaway.ro
+  </a>{" "}
+  sau ne poți contacta prin{" "}
+  <Link to="/contact" style={{ color: "var(--accent)", textDecoration: "none" }}>
+    pagina de contact
+  </Link>
+  .
+</p>
         </>
       )}
 
@@ -246,12 +240,10 @@ export default function Cookies() {
               (e.g., site language, cookie consent).
             </li>
             <li>
-              <strong>Analytics cookies</strong> – help us understand how the
-              Website is used (e.g., pages visited, session duration) to improve
-              content and structure. May be provided by third parties such as{" "}
-              <strong>Google Analytics</strong> or{" "}
-              <strong>Vercel Analytics</strong>.
-            </li>
+  <strong>Analytics cookies</strong> – with your permission, we use Google
+  Analytics cookies to understand how visitors use our website, including
+  which pages they visit.
+</li>
             <li>
               <strong>Marketing / media cookies</strong> – may come from
               embedded external platforms (e.g., <strong>YouTube</strong>,{" "}
@@ -272,9 +264,7 @@ export default function Cookies() {
 
           <h2 className="font-cormorant">4. How to manage cookies</h2>
           <p style={{ lineHeight: 1.7 }}>
-            On your first visit, you may choose which cookies you accept (via a
-            consent banner, if enabled). You can change these choices at any time
-            or delete existing cookies in your browser settings.
+          On your first visit, choose “Accept analytics” to allow Google Analytics or “Decline analytics” to keep it off. You can change your choice at any time using “Cookie settings” at the bottom of the page.
           </p>
           <p style={{ lineHeight: 1.7 }}>
             Most browsers allow: full/partial blocking of cookies, automatic
@@ -291,18 +281,16 @@ export default function Cookies() {
               close the browser;
             </li>
             <li>
-              <strong>persistent cookies</strong> – remain on your device for a
-              set period (usually between 1 day and 12 months), until expiry or
-              manual deletion.
-            </li>
+  <strong>persistent cookies</strong> – stay on your device until they
+  expire or you delete them. Google Analytics cookies expire after
+  two years by default. Your browser or site settings may shorten
+  this period.
+</li>
           </ul>
 
           <h2 className="font-cormorant">6. Your consent</h2>
           <p style={{ lineHeight: 1.7 }}>
-            By using the Website and accepting the consent banner, you agree to
-            the use of cookies as described in this Policy. You may withdraw your
-            consent at any time by deleting cookies or adjusting your browser
-            settings.
+          Google Analytics only runs if you give your consent. To withdraw it, open “Cookie settings” and select “Decline analytics”.
           </p>
 
           <h2 className="font-cormorant">7. Policy updates</h2>
@@ -314,17 +302,16 @@ export default function Cookies() {
 
           <h2 className="font-cormorant">8. Contact</h2>
           <p style={{ lineHeight: 1.7 }}>
-            If you have questions about this Policy or how we use cookies, please
-            contact us at{" "}
-            <a href="mailto:contact@midaway.ro" style={{ color: "var(--accent)" }}>
-              contact@midaway.ro
-            </a>{" "}
-            or via{" "}
-            <Link to="/contact" style={{ color: "var(--accent)", textDecoration: "none" }}>
-              the contact page
-            </Link>
-            .
-          </p>
+  If you have any questions about this policy or how we use cookies,
+  email us at{" "}
+  <a href="mailto:contact@midaway.ro" style={{ color: "var(--accent)" }}>
+    contact@midaway.ro
+  </a>{" "}
+  or use our{" "}
+  <Link to="/contact" style={{ color: "var(--accent)", textDecoration: "none" }}>
+    contact page
+  </Link>.
+</p>
         </>
       )}
     </div>

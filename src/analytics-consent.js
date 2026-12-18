@@ -156,3 +156,57 @@ settings.addEventListener("click", () => {
   settings.hidden = true;
   accept.focus();
 });
+
+const labels = {
+    ro: {
+      panel: "Preferin\u021be cookie-uri",
+      text: "Folosim Google Analytics pentru a m\u0103sura vizitele, cu acordul t\u0103u.",
+      link: "Politica privind cookie-urile",
+      accept: "Accept statisticile",
+      refuse: "Refuz statisticile",
+      settings: "Set\u0103ri cookie-uri",
+    },
+    en: {
+      panel: "Cookie preferences",
+      text: "We use optional Google Analytics cookies to understand how visitors use our website.",
+      link: "Cookie Policy",
+      accept: "Accept analytics",
+      refuse: "Decline analytics",
+      settings: "Cookie settings",
+    },
+  };
+  
+  function syncCookieLanguage() {
+    const buttons = document.querySelectorAll('[aria-label="Language switch"] button');
+    const active = Array.from(buttons).find(button =>
+      button.getAttribute("aria-pressed") === "true" ||
+      button.style.background === "var(--accent)"
+    );
+  
+    const pageLanguage = active?.textContent.trim() || document.documentElement.lang;
+    const language = pageLanguage.toLowerCase().startsWith("en") ? "en" : "ro";
+    if (panel.lang === language) return;
+  
+    const text = labels[language];
+    panel.lang = language;
+    settings.lang = language;
+    panel.setAttribute("aria-label", text.panel);
+    panel.querySelector("p").textContent = text.text;
+    panel.querySelector("a").textContent = text.link;
+    accept.textContent = text.accept;
+    refuse.textContent = text.refuse;
+    settings.textContent = text.settings;
+  }
+  
+  const languageObserver = new MutationObserver(syncCookieLanguage);
+  languageObserver.observe(document.getElementById("root"), {
+    subtree: true,
+    childList: true,
+    attributes: true,
+    attributeFilter: ["aria-pressed", "style"],
+  });
+  languageObserver.observe(document.documentElement, {
+    attributes: true,
+    attributeFilter: ["lang"],
+  });
+  syncCookieLanguage();
