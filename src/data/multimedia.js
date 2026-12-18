@@ -65,15 +65,6 @@ export const MEDIA = [
     tags: ["instagram", "teaser"],
   },
 
-  // PODCAST (Spotify embed)
-  {
-    id: "pod-1",
-    type: "audio",
-    title: "Podcast — Episod 1 (în curând)",
-    embed: "https://open.spotify.com/embed/episode/4rOoJ6Egrf8K2IrywzwOMk?utm_source=generator",
-    tags: ["podcast", "audio"],
-  },
-
   // ALBUM FOTO – înlocuiește lista lungă de poze
   {
     id: "album-apus",
