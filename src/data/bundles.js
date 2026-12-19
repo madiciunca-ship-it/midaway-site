@@ -99,7 +99,7 @@ export const BUNDLES = [
     isNew: true,
 
     // Ascuns până la lansarea campaniei de Crăciun.
-    hidden: true,
+    hidden: false, 
 
     title: "Pachet MIDAWAY",
     seoTitle: "Pachet MIDAWAY | Mida Malena",
@@ -111,7 +111,7 @@ export const BUNDLES = [
     year: 2026,
     genre: "Pachet promoțional",
     location: "Asia",
-    tags: ["Asia", "pachet promoțional", "colecție completă", "Mida Malena"],
+    tags: ["Asia", "pachet promoțional", "colecție completă", "experiențe reale", "Mida Malena"],
 
     // O urcăm înainte de lansarea campaniei.
     coverUrl: "/assets/books/pachet-midaway-cover.png",
