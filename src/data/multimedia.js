@@ -22,39 +22,41 @@ export function photos(fileNames, baseTitle = "Asia într-o fotografie") {
 
 // Tipuri: "photo" | "video" | "audio" | "interview" | "instagram" | "album"
 export const MEDIA = [
-  // VIDEO demo
-  {
-    id: "trailer",
-    type: "video",
-    title: "Midaway — lansare website",
-    url: "https://youtu.be/YfaRLnoFP44",
-    // thumb: "/assets/media/trailer.jpg",
-    tags: ["video", "lansare", "teaser"],
-  },
-
-  // INTERVIURI (YouTube)
-  {
-    id: "int-lansare",
-    type: "interview",
-    title: "Interviu lansare cărți — Mida Malena",
-    url: "https://www.youtube.com/watch?v=5ylLtf8H2Lk&t=2258s",
-    tags: ["interviu", "mida"],
-  },
-  {
-    id: "int-biblioteca",
-    type: "interview",
-    title: "Mida Malena — oaspetele Bibliotecii Petre Dulfu Baia Mare",
-    url: "https://www.youtube.com/watch?v=jDMBnyYm3EI&t=800s",
-    tags: ["interviu", "mida", "biblioteca"],
-  },
-  {
-    id: "int-provocari",
-    type: "interview",
-    title: "Întrebări și provocări — Bucăți dintr-un suflet nomad (cu Vio Pârja)",
-    url: "https://www.youtube.com/watch?v=3lRh_G3gfTM",
-    tags: ["interviu", "mida"],
-  },
-
+    // VIDEO
+    {
+      id: "trailer",
+      type: "video",
+      title: "Midaway — lansare website",
+      url: "https://youtu.be/YfaRLnoFP44",
+      thumb: "/assets/media/miniaturi-video/midaway-lansare.jpg",
+      tags: ["video", "lansare", "teaser"],
+    },
+  
+    // INTERVIURI
+    {
+      id: "int-lansare",
+      type: "interview",
+      title: "Interviu lansare cărți — Mida Malena",
+      url: "https://www.youtube.com/watch?v=5ylLtf8H2Lk&t=2258s",
+      thumb: "/assets/media/miniaturi-video/interviu-lansare.jpg",
+      tags: ["interviu", "mida"],
+    },
+    {
+      id: "int-biblioteca",
+      type: "interview",
+      title: "Mida Malena — oaspetele Bibliotecii Petre Dulfu Baia Mare",
+      url: "https://www.youtube.com/watch?v=jDMBnyYm3EI&t=800s",
+      thumb: "/assets/media/miniaturi-video/interviu-biblioteca.jpg",
+      tags: ["interviu", "mida", "biblioteca"],
+    },
+    {
+      id: "int-provocari",
+      type: "interview",
+      title: "Întrebări și provocări — Bucăți dintr-un suflet nomad (cu Vio Pârja)",
+      url: "https://www.youtube.com/watch?v=3lRh_G3gfTM",
+      thumb: "/assets/media/miniaturi-video/interviu-provocari.jpg",
+      tags: ["interviu", "mida"],
+    },
   // INSTAGRAM – acum îl afișăm EMBED în card
   {
     id: "ig-trailer",

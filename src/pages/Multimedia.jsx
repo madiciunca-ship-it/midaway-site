@@ -53,6 +53,7 @@ export default function Multimedia() {
   const [q, setQ] = useState("");
   const [lang, setLang] = useState(() => getSiteLanguage(["multimedia.lang"]));
   
+
   React.useEffect(() => {
     if (typeof window !== "undefined") {
       setSiteLanguage(lang, ["multimedia.lang"]);
@@ -305,11 +306,8 @@ export default function Multimedia() {
             lang={lang}
             open={openIds.has(item.id)}
             onToggle={() => toggleOpen(item.id)}
-            getThumb={() =>
-              item.thumb ||
-              (["video", "interview"].includes(item.type) ? youTubeThumb(item.url) : null) ||
-              FALLBACK_THUMB
-            }
+            getThumb={() => item.thumb || FALLBACK_THUMB}
+            
           />
           ))}
         </div>
@@ -371,6 +369,7 @@ export default function Multimedia() {
 }
 
 function Card({ item, lang, open, onToggle, getThumb }) {
+  const [showYouTubePrompt, setShowYouTubePrompt] = useState(false);
   const isVideo = item.type === "video" || item.type === "interview";
   const isAudio = item.type === "audio";
   const isPhoto = item.type === "photo";
@@ -398,44 +397,84 @@ function Card({ item, lang, open, onToggle, getThumb }) {
     <div style={cardStyle}>
       <div style={mediaBox}>
         {/* VIDEO / INTERVIU (YouTube) */}
-        {isVideo && (
-          <>
-            {open ? (
-              <iframe
-                title={item.title}
-                src={youTubeEmbed(item.url)}
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                allowFullScreen
-                style={{ position: "absolute", inset: 0, width: "100%", height: "100%", border: 0 }}
-              />
-            ) : (
-              <button
-                onClick={onToggle}
-                style={{
-                  position: "absolute",
-                  inset: 0,
-                  width: "100%",
-                  height: "100%",
-                  border: 0,
-                  cursor: "pointer",
-                  backgroundImage: `url(${getThumb()})`,
-                  backgroundSize: "cover",
-                  backgroundPosition: "center",
-                }}
-                aria-label={`Play ${item.title}`}
-              >
-                <span
-                  style={{
-                    position: "absolute",
-                    inset: 0,
-                    background: "linear-gradient(to top, rgba(0,0,0,.35), rgba(0,0,0,.05))",
-                  }}
-                />
-                <PlayIcon />
-              </button>
-            )}
-          </>
-        )}
+{isVideo && (
+  <>
+    {open ? (
+      <>
+        <iframe
+          title={item.title}
+          src={youTubeEmbed(item.url)}
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowFullScreen
+          style={{ position: "absolute", inset: 0, width: "100%", height: "100%", border: 0 }}
+        />
+        <button
+          type="button"
+          onClick={onToggle}
+          style={{ position: "absolute", top: 8, right: 8, zIndex: 1 }}
+        >
+          {lang === "en" ? "Close player" : "Închide playerul"}
+        </button>
+      </>
+    ) : showYouTubePrompt ? (
+      <div
+        style={{
+          position: "absolute",
+          inset: 0,
+          padding: 12,
+          overflowY: "auto",
+          background: "#fffaf3",
+          color: "#29211e",
+          textAlign: "center",
+        }}
+      >
+        <p>
+          {lang === "en"
+            ? "This video is hosted on YouTube. If you load it, YouTube may use cookies."
+            : "Acest clip este găzduit pe YouTube. Dacă îl încarci, YouTube poate folosi cookie-uri."}
+        </p>
+        <button
+          type="button"
+          onClick={(event) => {
+            setShowYouTubePrompt(false);
+            onToggle(event);
+          }}
+        >
+          {lang === "en" ? "Load YouTube video" : "Încarcă videoclipul"}
+        </button>{" "}
+        <button type="button" onClick={() => setShowYouTubePrompt(false)}>
+          {lang === "en" ? "Cancel" : "Anulează"}
+        </button>
+      </div>
+    ) : (
+      <button
+        type="button"
+        onClick={() => setShowYouTubePrompt(true)}
+        style={{
+          position: "absolute",
+          inset: 0,
+          width: "100%",
+          height: "100%",
+          border: 0,
+          cursor: "pointer",
+          backgroundImage: `url(${getThumb()})`,
+          backgroundSize: "cover",
+          backgroundPosition: "center",
+        }}
+        aria-label={lang === "en" ? `Play ${item.title}` : `Redă ${item.title}`}
+      >
+        <span
+          style={{
+            position: "absolute",
+            inset: 0,
+            background: "linear-gradient(to top, rgba(0,0,0,.35), rgba(0,0,0,.05))",
+          }}
+        />
+        <PlayIcon />
+      </button>
+    )}
+  </>
+)}
 
         {/* INSTAGRAM – revenim la varianta LINK + THUMB (nu embed) */}
         {isInstagram && (
